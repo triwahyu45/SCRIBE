@@ -1,6 +1,8 @@
 ---
-name: SCRIBE
-description: AI writing, scripting & growth studio — trend research, Viral Hooks, Storytelling, Dumbify, Anti-AI Humanizer v4, Voice DNA, & CRO copy for Reels/YT/carousels/landing pages.
+name: scribe
+description: AI writing, scripting & growth studio for trend research, Viral Hooks, Storytelling, Dumbify, Anti-AI Humanizer v4, Voice DNA, and CRO copy for Reels, YouTube, carousels, and landing pages. Use when drafting, humanizing, or tightening scripts and copy. Do NOT use for YouTube analytics/outlier CLI audits (use signal) or Android Instagram execution (use kitsune).
+license: MIT
+compatibility: Cross-platform (Markdown/writing workflows)
 ---
 
 # Content Writing Studio
