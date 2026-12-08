@@ -1,0 +1,46 @@
+{
+  "skill_name": "scribe",
+  "version": "1.0",
+  "evals": [
+    {
+      "id": 1,
+      "type": "positive",
+      "prompt": "Tulis ulang draf skrip Reels dan copy landing page ini agar tidak terasa kaku seperti tulisan AI memakai Anti-AI Humanizer v4, Dumbify, dan Voice DNA saya.",
+      "expected_trigger": "scribe"
+    },
+    {
+      "id": 2,
+      "type": "positive",
+      "prompt": "Buat 5 variasi viral hook pembuka 0-2 detik dan badan storytelling dengan open loop untuk konten edukasi teknologi dari riset tren 30 hari terakhir.",
+      "expected_trigger": "scribe"
+    },
+    {
+      "id": 3,
+      "type": "positive",
+      "prompt": "Ubah teks penjelasan teknis yang terlalu berat ini menjadi skrip carousel & YouTube yang tajam, mudah dicerna (Dumbify), dan konversi tinggi (CRO copy).",
+      "expected_trigger": "scribe"
+    },
+    {
+      "id": 4,
+      "type": "negative",
+      "prompt": "Jalankan analisis outlier channel YouTube, linting chapter 00:00, dan audit retensi video dengan 7 CLI tool Python.",
+      "expected_alternatives": [
+        "signal"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "negative",
+      "prompt": "Siapkan webhook resmi Meta Instagram Messaging API dengan verifikasi X-Hub-Signature-256 dan batas jendela balasan DM 24 jam.",
+      "expected_alternatives": [
+        "kitsune"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "task",
+      "prompt": "Sebutkan 5 tahapan rantai penulisan di SCRIBE dari riset hingga filter akhir.",
+      "expected_output": "5 tahap: (1) Trend & Conversion Brief, (2) Viral Hook 0-2s (Topic Clarity + Curiosity), (3) Storytelling Body (tension/turns/open loops), (4) Dumbify clarity pass (~8th grade body / ~6th grade hook), dan (5) Anti-AI Humanizer & Voice DNA Filter."
+    }
+  ]
+}
