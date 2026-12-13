@@ -34,7 +34,7 @@ git clone https://github.com/triwahyu45/SCRIBE.git ~/.claude/skills/SCRIBE
 
 - `SKILL.md` — 5-stage writing chain & Self-Audit Gate
 - `references/viral-hooks-and-storytelling.md` — Hook formulas, retention beats, & CRO copy
-- `references/dumbify-and-anti-ai.md` — 8th-grade clarity & 6 AI-slop tell removal
+- `references/dumbify-and-anti-ai.md` — 8th-grade clarity, 6 AI-slop tell removal, & Indonesian Reels/TikTok/Shorts caption guardrails
 - `references/voice-dna-builder.md` — Personal tone & cadence cloning
 - `references/youtube-and-instagram-growth.md` — YouTube packaging/retention/chapters/EDL/Shorts & IG captions/carousels/audits
 

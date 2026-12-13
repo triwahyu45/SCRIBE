@@ -28,3 +28,12 @@
 1. **Mark the Tells**: Scan sentence & paragraph shapes for staging, triads, and uniform cadence.
 2. **Rewrite**: Cut filler, put the decision/point first, and ground claims with concrete specifics.
 3. **Fact-Preservation Check**: Verify zero lost or altered facts, names, numbers, dates, quotes, or causal links.
+
+---
+
+## 3. Indonesian Social Caption Guardrails (Reels / TikTok / Shorts)
+
+- **Zero Em-Dashes (`—` / `--`) in Casual Captions**: Replace em-dashes with commas, periods, or parentheses; em-dashes read immediately as LLM output in Indonesian social feeds.
+- **5-Tag Viral Focus**: Use at most **5** high-signal hashtags matched to the destination platform (`#ReelsIndonesia` for IG, `#FYP` for TikTok, `#Shorts` for YouTube).
+- **Factual Music/OST Framing**: Never write *"terinspirasi"* when using a track that is already the film/project's well-known OST; reference it directly as the OST/soundtrack.
+- **0:00 Visual Hook Match**: Align the opening quote or hook in line 1 (before *"more..."*) with the exact visual shown at `t = 0.00s` in the video.
