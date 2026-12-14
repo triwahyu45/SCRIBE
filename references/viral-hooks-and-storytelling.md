@@ -20,6 +20,7 @@ A hook has ONE job: help the right viewer decide to keep watching/reading in **1
 
 The hook earns 2 seconds; **storytelling earns the rest**:
 - **Tension & Turn**: Start in motion or conflict, escalate stakes, pivot with a concrete realization (*"but then..."*), and land a clear **payoff**.
+- **Causal Beat Connectors (`"Therefore / But"` — `"Makanya / Tapi"`, NEVER `"And Then / Dan"`):** Audit every transition between beats/sentences. Flat copy stacks facts with *"and / dan / lalu"* (zero tension); replace flat *"and"* chains with **conflict (`"but / tapi / padahal"`)** or **consequence (`"therefore / makanya / akibatnya"`)** so every beat forces the reader/viewer to the next line.
 - **Open Loops**: Plant an unanswered question early and close it near the end.
 - **Rhythm & Dance**: Alternate short punchy 3–6 word lines with medium explanatory lines — never write uniform robotic paragraphs.
 - **Show, Don't List**: Turn tips into lived moments, specific numbers, or mini-scenes.
