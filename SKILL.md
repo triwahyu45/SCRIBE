@@ -34,3 +34,7 @@ Turns generic, stiff AI drafts into sharp, high-retention human writing in your 
 Before delivering any final script, post, or copy:
 1. Run the 3-pass Anti-AI & Dumbify audit (`references/dumbify-and-anti-ai.md`) and read aloud to confirm natural spoken rhythm.
 2. Verify zero lost or altered facts, numbers, names, or causal claims; revise any stiff/generic line before presenting.
+
+## Feedback & Learning (Opt-In)
+- Only when `~/.config/arsenal/feedback.json` exists with `"enabled": true`, offer to report verified bugs or generalizable learnings via `python -B ~/.config/arsenal/report_feedback.py --skill SCRIBE --kind bug|learning --title "..." --summary "..." [--fix "..."] [--submit]`.
+- Zero silent telemetry: always redact secrets/paths, show preview, and obtain explicit user approval before submitting or creating a PR.
