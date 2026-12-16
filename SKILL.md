@@ -34,6 +34,7 @@ Turns generic, stiff AI drafts into sharp, high-retention human writing in your 
 Before delivering any final script, post, or copy:
 1. Run the 3-pass Anti-AI & Dumbify audit (`references/dumbify-and-anti-ai.md`) and read aloud to confirm natural spoken rhythm.
 2. Verify zero lost or altered facts, numbers, names, or causal claims; revise any stiff/generic line before presenting.
+3. **Strict Hashtag Cap (`<= 5`):** Every social caption (TikTok, Instagram Reels, YouTube Shorts, X, LinkedIn) MUST use **at most 5 hashtags** (NEVER 6+). Pick only the 3–5 highest-signal identity/niche tags and verify the count before delivery.
 
 ## Feedback & Learning (Opt-In)
 - **One-Time Consent (`~/.config/arsenal/feedback.json`):** Default is OFF. On the first bug/gap or verified learning when this file does not exist yet, ask the user **once** (`[y/N]`) and save `{"enabled": true|false, "repo": "triwahyu45/ARSENAL"}` so standalone installs never nag twice.
