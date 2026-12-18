@@ -1,6 +1,6 @@
 # SCRIBE — AI Writing, Viral Hooks, Humanizer & Voice DNA
 
-![SCRIBE Showcase](https://raw.githubusercontent.com/triwahyu45/ARSENAL/main/assets/showcase/showcase_scribe.jpg)
+![SCRIBE preview](social-preview.jpg)
 
 AI Agent Skill for **Antigravity**, **Claude Code**, and **OpenAI Codex**. 5-stage writing chain combining 30-day trend/CRO research, viral hooks, storytelling, 8th-grade Dumbify clarity, Anti-AI Humanizer v4, and Voice DNA matching.
 
