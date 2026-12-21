@@ -34,7 +34,7 @@ Turns generic, stiff AI drafts into sharp, high-retention human writing in your 
 Before delivering any final script, post, or copy:
 1. Run the 3-pass Anti-AI & Dumbify audit (`references/dumbify-and-anti-ai.md`) and read aloud to confirm natural spoken rhythm.
 2. Verify zero lost or altered facts, numbers, names, or causal claims; revise any stiff/generic line before presenting.
-3. **Strict Hashtag Cap (`<= 5`):** Every social caption (TikTok, Instagram Reels, YouTube Shorts, X, LinkedIn) MUST use **at most 5 hashtags** (NEVER 6+). Pick only the 3–5 highest-signal identity/niche tags and verify the count before delivery.
+3. **Strict Hashtag Cap (`<= 5` HARD LIMIT) & No Unrequested Links:** Every social caption (TikTok, Instagram Reels, YouTube Shorts, X, LinkedIn) MUST contain **at most 5 hashtags total** (explicitly count every `#` before replying — NEVER 6+, delete extras!). Pick 5 high-signal viral + niche-matched tags aligned to the account, and **omit external/GitHub links from the caption body** unless asked (creators pin links in comments).
 4. Check the draft with [copy_lint.py](scripts/copy_lint.py): `python -B scripts/copy_lint.py draft.md --strict --json`. Review the hook and cadence metrics in context.
 
 ## Updates & Feedback (Optional)

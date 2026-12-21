@@ -34,6 +34,6 @@
 ## 3. Indonesian Social Caption Guardrails (Reels / TikTok / Shorts)
 
 - **Zero Em-Dashes (`—` / `--`) in Casual Captions**: Replace em-dashes with commas, periods, or parentheses; em-dashes read immediately as LLM output in Indonesian social feeds.
-- **5-Tag Viral Focus**: Use at most **5** high-signal hashtags matched to the destination platform (`#ReelsIndonesia` for IG, `#FYP` for TikTok, `#Shorts` for YouTube).
+- **Strict 5-Tag Viral Focus (COUNT BEFORE SENDING):** Use **at most 5 hashtags total** (NEVER 6+). Mix broad viral platform reach with exact account niche tags (e.g. `#ReelsIndonesia` / `#FYP` / `#Shorts` + 3–4 niche tags). Omit external/GitHub links from the caption body unless explicitly requested (leave links for the creator's pinned comment).
 - **Factual Music/OST Framing**: Never write *"terinspirasi"* when using a track that is already the film/project's well-known OST; reference it directly as the OST/soundtrack.
 - **0:00 Visual Hook Match**: Align the opening quote or hook in line 1 (before *"more..."*) with the exact visual shown at `t = 0.00s` in the video.
