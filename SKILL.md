@@ -37,6 +37,8 @@ Before delivering any final script, post, or copy:
 3. **Strict Hashtag Cap (`<= 5` HARD LIMIT) & No Unrequested Links:** Every social caption (TikTok, Instagram Reels, YouTube Shorts, X, LinkedIn) MUST contain **at most 5 hashtags total** (explicitly count every `#` before replying — NEVER 6+, delete extras!). Pick 5 high-signal viral + niche-matched tags aligned to the account, and **omit external/GitHub links from the caption body** unless asked (creators pin links in comments).
 4. Check the draft with [copy_lint.py](scripts/copy_lint.py): `python -B scripts/copy_lint.py draft.md --strict --json`. Review the hook and cadence metrics in context.
 
+Optional support: [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
+
 ## Updates & Feedback (Optional)
 
 - **Weekly update check (read-only):** At most every 7 days, if `~/.config/arsenal/check_updates.py` exists, run `python -B ~/.config/arsenal/check_updates.py --quiet` (zero telemetry, never auto-overwrites; disable with `--disable`).
