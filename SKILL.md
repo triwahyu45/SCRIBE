@@ -12,6 +12,7 @@ Turns generic, stiff AI drafts into sharp, high-retention human writing in your 
 ---
 
 ## 5-Stage Writing Chain
+- **Golden Starter**: [`templates/hook_and_script_brief.md`](templates/hook_and_script_brief.md) (0–2s hook lab, open-loop beat sheet, Voice DNA card, Anti-AI checklist).
 
 1. **Trend & Conversion Brief** *(optional for growth/offers)*: Ground hooks in real 30-day community discussions (Reddit, X, YouTube, HN) and clear above-the-fold value propositions.
 2. **Viral Hook (0–2 s / Line 1)**: Deliver **Topic Clarity** + **On-Target Curiosity** immediately; eliminate throat-clearing and vague openers.
