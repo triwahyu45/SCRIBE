@@ -1,6 +1,6 @@
 ---
 name: scribe
-description: "PRIMARY AI writing, viral hooks & storytelling studio: 30-day trend research, 0-2s viral hooks, open-loop storytelling, Dumbify clarity, Anti-AI Humanizer v4, Voice DNA, and CRO copy for Reels/YT/landing pages. NOT for YT CLI analytics (signal) or IG ops (kitsune)."
+description: "PRIMARY AI writing, viral hooks & storytelling studio: 30-day trend research, 0-2s viral hooks, open-loop storytelling, Dumbify clarity, Anti-AI Humanizer v4, Voice DNA, and CRO copy for Reels/YT/landing pages. Use when drafting scripts, hooks, captions, or persuasive copy. NOT for YT CLI analytics (signal) or IG ops (kitsune)."
 license: MIT
 compatibility: Cross-platform (Markdown/writing workflows)
 ---
@@ -29,6 +29,25 @@ Turns generic, stiff AI drafts into sharp, high-retention human writing in your 
 - **Voice DNA Profile Builder**: [`references/voice-dna-builder.md`](references/voice-dna-builder.md) *(pairs with installed local ECC skills `brand-voice` & `content-engine`)*
 - **YouTube & Instagram Content Growth**: [`references/youtube-and-instagram-growth.md`](references/youtube-and-instagram-growth.md) *(pairs with installed local ECC skills `seo` & `marketing-campaign`)*
 ---
+
+## Quick Workflow
+
+1. Copy [`templates/hook_and_script_brief.md`](templates/hook_and_script_brief.md) and define audience, core insight, and Voice DNA.
+2. Write the 0–2s hook (topic clarity + curiosity), then build an open-loop body with varied sentence rhythm.
+3. Run Dumbify (~6th-grade hook, ~8th-grade body) and strip AI tells without changing any facts or numbers.
+4. Lint via `python -B scripts/copy_lint.py draft.md --strict --json` and enforce `<= 5` hashtags with no unrequested links.
+
+## Top Pitfalls
+
+- **Throat-clearing openers:** First line/2s must land topic clarity + curiosity immediately.
+- **6+ hashtags or caption links:** Hard cap is `<= 5` hashtags; omit external links unless asked.
+- **AI tells & inflated adjectives:** Cut staging phrases, rigid rhythm, and hype words; match spoken Voice DNA.
+- **Altering facts during polish:** Preserve every number, name, and causal claim verbatim.
+
+## Example Prompt → Output
+
+- *Prompt:* "Rewrite this stiff 30s Reels draft into casual Indonesian with a sharp 0–2s hook."
+- *Output:* Filled `hook_and_script_brief.md` + spoken-cadence script (`<= 5` hashtags) passing `python -B scripts/copy_lint.py draft.md --strict --json`.
 
 ## Mandatory Self-Audit & Revise-Before-Delivery Gate
 
