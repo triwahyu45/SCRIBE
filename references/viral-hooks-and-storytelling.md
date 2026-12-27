@@ -39,6 +39,30 @@ Use this calm, high-authority narrative arc for technical, STEM, energy, and eng
 
 ---
 
+## 2.6. Absurd-Rule Loop Story (`"In this town..."` / `"Di kota ini..."` — Voice-Over Blueprint)
+
+Clean-room storytelling architecture for 60 s–2 min first-person absurd-world shorts ready for TTS (e.g. ElevenLabs):
+
+- **4 Mandatory Pillars:** (1) visual rule understood in `≤3 s`, (2) consistent escalating logic with exact numbers, (3) clear narrator stance against the rule that flips at the end, (4) ending that mirrors/answers the hook for seamless replay loop.
+- **2 Speech Registers & Word Budgets:**
+  - **Flash (`60–90 s`, 6 beats):** `3–7` word punchy fragments, `~190 WPM` EN (`185–210` words @ 60 s; `260–280` @ 90 s).
+  - **Story (`~2 min`, 8 beats):** `8–14` word sentences, `~170 WPM` EN (`330–390` words).
+  - **Bahasa Indonesia:** trim word target by **`~15%`** (longer syllables) and verify actual TTS duration.
+- **6 Narrator-Position Variants (A–F):**
+  - **A. Victim → Master (comedy, ~2 min):** narrator's own habit triggers the rule → fix overshoots → masters the rule.
+  - **B. Passive Chaos → Home Twist (comedy, ~2 min):** world rule hits everyone → narrator helps someone → applies to own family + dialogue punchline.
+  - **C. Closed World → Hidden Truth (serious, ~2 min, present tense):** caste hierarchy + fatal myth → infiltrates → exposes lie → reverses the hook (*"For the first time, it stops"*).
+  - **D. Forbidden Rule → Family Secret (mystery/eerie, ~2 min, past tense):** 3 visible categories + forbidden one → family anomaly → breaks rule → quiet atmosphere reveal (no gore).
+  - **E. Everyone Except Me (flash comedy, 60 s):** exception hook → 3-citizen montage → stakes challenge → staccato win → **mirror button** (*"Now everyone [Y]. Except me."*).
+  - **F. Bottom → Top Economy (flash comedy, 90 s):** rule creates economy + catch → named rich citizens + visual wealth symbols → numbered failed plans → rising counter twist → reverse domino.
+- **Core Beat Flow & Retention Rules:**
+  - **Hook → Context (exact rule + 3–5 escalating citizen vignettes + `"Even the..."`) → Payoff (`"And me?"` + family/friend dialogue + overshoot/reversal + staccato climax) → Loop (1 in-world specific CTA *before* the closing mirror line).**
+  - **Callback Ledger:** every named citizen/place introduced in the montage **must return at least once** in the climax/domino, preferably in the **same order** (cut any unused character).
+  - **Visual-First & Series Mode:** 1 drawable shot per sentence; for recurring channels, keep 1 fixed cast, 1 signature habit/sound word (as big on-screen text), and 1-clause continuity while staying standalone.
+  - **TTS Delivery Notes:** 1 sentence per line, zero timestamps/beat labels, max `3` ellipses (`...`) for suspense pauses, expressive low-mid stability, `~1.05–1.1×` speed (flash) or `~0.95×` hushed ending (mystery).
+
+---
+
 ## 3. 30-Day Signal-First Trend Research & CRO (`last30days` + `marketingskills`)
 
 - **Trend Mining**: Search Reddit, X, YouTube, and HN from the past 30 days; rank by real upvotes, comments, and recurring frustrations; extract exact audience phrasing.
