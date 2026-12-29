@@ -25,7 +25,7 @@ Turns generic, stiff AI drafts into sharp, high-retention human writing in your 
 ## Sub-Modules (Load Only What You Need)
 
 - **Viral Hooks, Storytelling & 30-Day Trend/CRO**: [`references/viral-hooks-and-storytelling.md`](references/viral-hooks-and-storytelling.md)
-- **Dumbify, Anti-AI Writing & Humanizer v4**: [`references/dumbify-and-anti-ai.md`](references/dumbify-and-anti-ai.md)
+- **Dumbify, Anti-AI Writing & Humanizer v4**: [`references/dumbify-and-anti-ai.md`](references/dumbify-and-anti-ai.md) *(incl. `StoryScope` structural narrative counter-rules & per-model habits)*
 - **Voice DNA Profile Builder**: [`references/voice-dna-builder.md`](references/voice-dna-builder.md) *(pairs with installed local ECC skills `brand-voice` & `content-engine`)*
 - **YouTube & Instagram Content Growth**: [`references/youtube-and-instagram-growth.md`](references/youtube-and-instagram-growth.md) *(pairs with installed local ECC skills `seo` & `marketing-campaign`)*
 - **Micro-Mystery Series & Voice Pacing**: [`references/micro-mystery-and-voice-pacing.md`](references/micro-mystery-and-voice-pacing.md) *(everyday curiosity hooks, POV survival serial, 3-angle brainstorm, one-thought lines, storyteller pauses, no-music default)*
