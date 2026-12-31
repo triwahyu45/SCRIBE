@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCRIBE"
+  short_description: "Write hooks, scripts, captions, and conversion copy."
+  brand_color: "#EC4899"
